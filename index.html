@@ -28,7 +28,7 @@
     main {
       max-width: 46rem;
       margin: auto;
-      padding: 2rem;
+      padding: 1.5rem;
       background: white;
       border-radius: 1rem;
     }
@@ -39,6 +39,7 @@
 
     .row {
       display: flex;
+      flex-direction: column;
       gap: 1rem;
     }
 
@@ -146,13 +147,13 @@
       text-align: center;
     }
 
-    @media (max-width: 38rem) {
+    @media (min-width: 38rem) {
       main {
-        padding: 1.5rem;
+        padding: 2rem;
       }
 
       .row {
-        flex-direction: column;
+        flex-direction: row;
       }
     }
   </style>
